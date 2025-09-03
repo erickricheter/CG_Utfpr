@@ -1,0 +1,26 @@
+# ninja log v6
+29	235	7786043654910101	CGUtfpr_autogen/timestamp	2b86d6adf91433a7
+722	4181	7786040409007280	CMakeFiles/CGUtfpr.dir/main.cpp.obj	6c884b25190e9590
+29	235	7786043654910101	CGUtfpr_autogen/mocs_compilation.cpp	2b86d6adf91433a7
+29	235	7786043654910101	C:/Users/geren/OneDrive/Documentos/CGUtfpr/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/CGUtfpr_autogen/timestamp	2b86d6adf91433a7
+29	235	7786043654910101	C:/Users/geren/OneDrive/Documentos/CGUtfpr/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/CGUtfpr_autogen/mocs_compilation.cpp	2b86d6adf91433a7
+719	4408	7786040408977215	CMakeFiles/CGUtfpr.dir/CGUtfpr_autogen/mocs_compilation.cpp.obj	74ec11820d8d8957
+236	2949	7786043656979576	CMakeFiles/CGUtfpr.dir/mainwindow.cpp.obj	a0391745d9e06fa9
+28	218	7786044330766585	CGUtfpr_autogen/timestamp	2b86d6adf91433a7
+28	218	7786044330766585	CGUtfpr_autogen/mocs_compilation.cpp	2b86d6adf91433a7
+28	218	7786044330766585	C:/Users/geren/OneDrive/Documentos/CGUtfpr/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/CGUtfpr_autogen/timestamp	2b86d6adf91433a7
+28	218	7786044330766585	C:/Users/geren/OneDrive/Documentos/CGUtfpr/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/CGUtfpr_autogen/mocs_compilation.cpp	2b86d6adf91433a7
+223	3065	7786044332722672	CMakeFiles/CGUtfpr.dir/main.cpp.obj	6c884b25190e9590
+219	3441	7786044332688733	CMakeFiles/CGUtfpr.dir/mainwindow.cpp.obj	a0391745d9e06fa9
+3441	3725	7786044364903753	CGUtfpr.exe	21d823cc5403c63e
+9	548	7786053162443492	CGUtfpr_autogen/timestamp	2b86d6adf91433a7
+9	548	7786053162443492	CGUtfpr_autogen/mocs_compilation.cpp	2b86d6adf91433a7
+9	548	7786053162443492	C:/Users/geren/OneDrive/Documentos/CGUtfpr/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/CGUtfpr_autogen/timestamp	2b86d6adf91433a7
+9	548	7786053162443492	C:/Users/geren/OneDrive/Documentos/CGUtfpr/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/CGUtfpr_autogen/mocs_compilation.cpp	2b86d6adf91433a7
+28	575	7786053605681943	CGUtfpr_autogen/timestamp	2b86d6adf91433a7
+28	575	7786053605681943	CGUtfpr_autogen/mocs_compilation.cpp	2b86d6adf91433a7
+28	575	7786053605681943	C:/Users/geren/OneDrive/Documentos/CGUtfpr/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/CGUtfpr_autogen/timestamp	2b86d6adf91433a7
+28	575	7786053605681943	C:/Users/geren/OneDrive/Documentos/CGUtfpr/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/CGUtfpr_autogen/mocs_compilation.cpp	2b86d6adf91433a7
+575	2930	7786053606401106	CMakeFiles/CGUtfpr.dir/CGUtfpr_autogen/mocs_compilation.cpp.obj	74ec11820d8d8957
+578	3068	7786053606436763	CMakeFiles/CGUtfpr.dir/mainwindow.cpp.obj	a0391745d9e06fa9
+3068	3297	7786053631326406	CGUtfpr.exe	21d823cc5403c63e
